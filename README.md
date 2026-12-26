@@ -1,9 +1,9 @@
-# Нічна зміна — Демо 0.0.4
+# Нічна зміна — Демо 0.0.5
 
 Горор про нічного продавця в кіоску. У демо — ночі 1–2. Мови: українська, англійська.
 
 ## Як завантажити
-1. Відкрийте [сторінку демо](../../releases/latest) і завантажте `NichnaZmina_Demo_0.0.4.zip` (522 МБ).
+1. Відкрийте [сторінку демо](../../releases/latest) і завантажте `NichnaZmina_Demo_0.0.5.zip` (522 МБ).
 2. Розпакуйте весь архів у будь-яку папку.
 3. Запустіть `NichnaZmina.exe`. Якщо Windows покаже попередження — «Докладніше» → «Усе одно запустити»: програма не підписана.
 
@@ -15,11 +15,11 @@
 
 ---
 
-# Night Shift — Demo 0.0.4
+# Night Shift — Demo 0.0.5
 
 A horror game about a night-shift kiosk clerk. The demo covers nights 1–2, in Ukrainian or English.
 
-1. Open the [demo page](../../releases/latest) and download `NichnaZmina_Demo_0.0.4.zip` (522 MB).
+1. Open the [demo page](../../releases/latest) and download `NichnaZmina_Demo_0.0.5.zip` (522 MB).
 2. Unpack the whole archive into any folder.
 3. Run `NichnaZmina.exe`. If Windows shows a warning, click "More info" → "Run anyway": the game is not signed.
 
