@@ -1,11 +1,13 @@
-# Нічна зміна — Демо 0.0.7
+# Здачі нема — Демо 0.0.8
 
 Горор про нічного продавця в кіоску. У демо — ночі 1–2. Мови: українська, англійська.
 
+Раніше гра називалася «Нічна зміна». Збереження з попередніх версій працюють.
+
 ## Як завантажити
-1. Відкрийте [сторінку демо](../../releases/latest) і завантажте `NichnaZmina_Demo_0.0.7.zip` (541 МБ).
+1. Відкрийте [сторінку демо](../../releases/latest) і завантажте `ZdachiNema_Demo_0.0.8.zip` (564 МБ).
 2. Розпакуйте весь архів у будь-яку папку.
-3. Запустіть `NichnaZmina.exe`. Якщо Windows покаже попередження — «Докладніше» → «Усе одно запустити»: програма не підписана.
+3. Запустіть `ZdachiNema.exe`. Якщо Windows покаже попередження — «Докладніше» → «Усе одно запустити»: програма не підписана.
 
 Перший запуск ночі триває до хвилини, далі — кілька секунд.
 
@@ -15,13 +17,13 @@
 
 ---
 
-# Night Shift — Demo 0.0.7
+# No Change Given — Demo 0.0.8
 
-A horror game about a night-shift kiosk clerk. The demo covers nights 1–2, in Ukrainian or English.
+A horror game about a night-shift kiosk clerk. The demo covers nights 1–2, in Ukrainian or English. Previously called "Night Shift"; old saves still work.
 
-1. Open the [demo page](../../releases/latest) and download `NichnaZmina_Demo_0.0.7.zip` (541 MB).
+1. Open the [demo page](../../releases/latest) and download `ZdachiNema_Demo_0.0.8.zip` (564 MB).
 2. Unpack the whole archive into any folder.
-3. Run `NichnaZmina.exe`. If Windows shows a warning, click "More info" → "Run anyway": the game is not signed.
+3. Run `ZdachiNema.exe`. If Windows shows a warning, click "More info" → "Run anyway": the game is not signed.
 
 The first launch takes up to a minute. Requires 64-bit Windows 10 or 11 and a graphics card with DirectX 12 or Vulkan.
 
