@@ -1,11 +1,11 @@
-# Ціна Спогадів — Демо 0.0.11
+# Ціна Спогадів — Демо 0.0.12
 
 Горор про нічного продавця в кіоску. У демо — ночі 1–2. Мови: українська, англійська.
 
 Раніше гра називалася «Здачі нема», а ще раніше — «Нічна зміна». Збереження з попередніх версій працюють.
 
 ## Як завантажити
-1. Відкрийте [сторінку демо](../../releases/latest) і завантажте `TsinaSpohadiv_Demo_0.0.11.zip` (564 МБ).
+1. Відкрийте [сторінку демо](../../releases/latest) і завантажте `TsinaSpohadiv_Demo_0.0.12.zip` (566 МБ).
 2. Розпакуйте весь архів у будь-яку папку.
 3. Запустіть `TsinaSpohadiv.exe`. Якщо Windows покаже попередження — «Докладніше» → «Усе одно запустити»: програма не підписана.
 
@@ -17,11 +17,11 @@
 
 ---
 
-# The Price of Memories — Demo 0.0.11
+# The Price of Memories — Demo 0.0.12
 
 A horror game about a night-shift kiosk clerk. The demo covers nights 1–2, in Ukrainian or English. Previously called "No Change Given" and "Night Shift"; old saves still work.
 
-1. Open the [demo page](../../releases/latest) and download `TsinaSpohadiv_Demo_0.0.11.zip` (564 MB).
+1. Open the [demo page](../../releases/latest) and download `TsinaSpohadiv_Demo_0.0.12.zip` (566 MB).
 2. Unpack the whole archive into any folder.
 3. Run `TsinaSpohadiv.exe`. If Windows shows a warning, click "More info" → "Run anyway": the game is not signed.
 
